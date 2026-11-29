@@ -31,7 +31,7 @@ msgstr "_Kopēt ceļu starpliktuvē"
 
 #: thunar-plugin/du-chart.c:343
 msgid "Mo_ve to Trash"
-msgstr "Pār_vietot uz miskasti"
+msgstr "Pār_vietot uz atkritni"
 
 #: thunar-plugin/du-chart.c:349
 msgid "Go to _Parent Folder"
@@ -48,7 +48,7 @@ msgstr "Tā_lināt"
 #: thunar-plugin/du-view.c:107
 #, c-format
 msgid "Failed to move \"%s\" to the trash"
-msgstr "Neizdevās pārvietot „%s” uz miskasti"
+msgstr "Neizdevās pārvietot „%s” uz atkritni"
 
 #: thunar-plugin/du-view.c:223
 #, c-format
