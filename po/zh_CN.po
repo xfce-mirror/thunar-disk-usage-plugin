@@ -61,13 +61,13 @@ msgstr[0] "无法读取 %u  文件夹"
 #, c-format
 msgid "Scanning… %s in %s item"
 msgid_plural "Scanning… %s in %s items"
-msgstr[0] ""
+msgstr[0] "扫描中……第 %s 项，共 %s 项"
 
 #: thunar-plugin/du-view.c:246
 #, c-format
 msgid "%s in %s item"
 msgid_plural "%s in %s items"
-msgstr[0] ""
+msgstr[0] "第 %s 项，共 %s 项"
 
 #: thunar-plugin/tdu-page.c:213
 msgid "Disk Usage"
