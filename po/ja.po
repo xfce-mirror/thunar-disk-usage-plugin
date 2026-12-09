@@ -60,28 +60,28 @@ msgstr[0] "%u フォルダーを読み取れませんでした"
 #, c-format
 msgid "Scanning… %s in %s item"
 msgid_plural "Scanning… %s in %s items"
-msgstr[0] ""
+msgstr[0] "スキャン中… %s/%s アイテム"
 
 #: thunar-plugin/du-view.c:246
 #, c-format
 msgid "%s in %s item"
 msgid_plural "%s in %s items"
-msgstr[0] ""
+msgstr[0] "%s/%s アイテム"
 
 #: thunar-plugin/tdu-page.c:213
 msgid "Disk Usage"
-msgstr ""
+msgstr "ディスク使用量"
 
 #: thunar-plugin/tdu-provider.c:171
 msgid "Show _Disk Usage"
-msgstr ""
+msgstr "ディスク使用量を表示(_D)"
 
 #: thunar-plugin/tdu-provider.c:172
 msgid "Show what takes up the space in this folder"
-msgstr ""
+msgstr "このフォルダーで何がスペースを占めているかを表示する"
 
 #. TRANSLATORS: window title, %s is the folder name
 #: thunar-plugin/tdu-window.c:151
 #, c-format
 msgid "Disk Usage — %s"
-msgstr ""
+msgstr "Disk Usage — %s"
