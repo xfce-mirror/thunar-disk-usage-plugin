@@ -1,11 +1,13 @@
-0.1.0 (unreleased)
+0.1.0 (2026-12-30)
 =====
+
 - First release: a "Disk Usage" tab in the properties dialog of a folder
   and "Show Disk Usage" (Ctrl+Alt+U) in the context menu, with a ring
   chart ported from Baobab
 - The folder is scanned in a thread of its own; directory cycles are
   skipped and the depth is limited
-- Translation Updates:
+
+Translation Updates:
   Albanian, Bulgarian, Catalan, Chinese (China), Chinese (Taiwan),
   Czech, Dutch, Esperanto, French, Georgian, German, Hungarian,
   Interlingue, Italian, Japanese, Kazakh, Korean, Latin, Latvian,
